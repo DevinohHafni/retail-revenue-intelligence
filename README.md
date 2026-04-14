@@ -79,5 +79,3 @@ Analyze online retail transaction data to identify key drivers of revenue, under
 - Explore growth opportunities in underperforming regions  
 
 ---
-
-## Project Structure
