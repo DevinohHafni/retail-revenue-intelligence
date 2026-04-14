@@ -1,0 +1,19 @@
+Problem Statement
+
+An online retail company seeks to analyze its transactional data to better understand sales performance, customer behavior, and the impact of order cancellations on overall revenue. The dataset includes detailed information such as invoices, products, quantities, pricing, customers, and countries.
+
+The management suspects that revenue leakage may be occurring due to returns, cancellations, and inconsistent purchasing patterns across different regions and customers.
+
+How can the company leverage transactional data to identify revenue leakage, understand customer purchasing behavior, and improve overall sales efficiency and profitability?
+
+Deliverables
+Data Preparation & Modeling (Python):
+Clean and transform the raw dataset, handle missing values, remove anomalies (such as cancellations), and prepare structured data for analysis.
+Data Analysis (SQL):
+Organize the data into structured tables and perform queries to extract insights on sales trends, customer behavior, revenue contribution, and cancellation patterns.
+Visualization & Insights (Power BI):
+Build an interactive dashboard to highlight key metrics such as total revenue, top products, customer segments, country-wise sales, and revenue loss due to cancellations.
+Report and Presentation:
+Summarize key findings, insights, and business recommendations in a structured report and present them clearly for decision-making.
+GitHub Repository:
+Maintain a well-organized repository containing Python scripts, SQL queries, dashboard files, and project documentation.
