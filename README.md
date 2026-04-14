@@ -6,6 +6,8 @@ This project presents a comprehensive data analytics solution for an online reta
 The solution integrates data processing, SQL-based analysis, and interactive visualization using Power BI to deliver a complete end-to-end analytics pipeline.
 
 ---
+<img width="1261" height="716" alt="image" src="https://github.com/user-attachments/assets/a4649a84-58b0-490b-a6e1-b764b0f972fe" />
+
 
 ## Problem Statement
 Analyze online retail transaction data to identify key drivers of revenue, understand customer purchasing behavior, evaluate product performance, and detect operational inefficiencies such as cancellations and returns.
